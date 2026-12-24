@@ -1,0 +1,38 @@
+/* 아맞다 색·글자·간격. 값은 앱 시안 3차(2026-12-24) 기준. tokens.json과 같은 값이다. */
+:root {
+  color-scheme: dark;
+  /* 글자 밝기 네 단계. 한 화면에서 text-1은 주인공 하나에만 쓴다 */
+  --text-1: #f5f8fb;      /* 답을 정하는 말, 지금 보는 것 */
+  --text-2: #d3dbe4;      /* 버튼 글, 고르는 칸, 본문 */
+  --text-3: #a3b0be;      /* 질문 아래 까닭 한 줄 */
+  --text-4: #8795a5;      /* 덧붙이는 말, 건너뛰기 */
+  /* 빛. 손전등, 달, 지금 볼 곳에만 쓴다. 버튼에는 쓰지 않는다 */
+  --beam: #ebcc76;
+  --beam-soft: #f6ecd2;
+  --on-beam: #0a1920;
+  /* 버튼 */
+  --do: #172d50;          /* 채운 버튼, 고른 칸 */
+  --do-line: #2f4d7a;
+  --do-on: #8fafd8;       /* 고른 칸의 테두리 */
+  --panel: #111d23;       /* 테두리 버튼의 바탕 */
+  --panel-low: #0a161d;   /* 둘 중 약한 쪽 버튼의 바탕 */
+  --line: #34444f;
+  /* 유리와 실 */
+  --glass: radial-gradient(circle at 34% 14%, rgba(196,216,236,.27), rgba(150,174,200,.13) 46%, rgba(120,146,174,.1) 72%, rgba(158,184,210,.2));
+  --glass-rim: rgba(205,221,238,.24);
+  --thread: #e56a6a;      /* 지나온 길을 잇는 실에만 쓴다. 오류 색이 아니다 */
+  /* 밤하늘. sky.js를 못 쓰는 기기에서는 이 그러데이션이 보인다 */
+  --night: #060f18;
+  --sky: linear-gradient(#010407, #02060a 17%, #03090f 33%, #060f18 50%, #07141a 67%, #0a1920 83%, #111d23);
+
+  --font: "Pretendard Variable", Pretendard, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+
+  /* 치수는 폭 390px 기준. --u에 (화면 폭 / 390)을 넣으면 함께 커지고 줄어든다 */
+  --u: 1;
+  --edge: calc(22px * var(--u));        /* 버튼과 칸이 화면 끝에서 떨어지는 거리 */
+  --edge-text: calc(34px * var(--u));   /* 질문이 화면 왼쪽에서 떨어지는 거리 */
+  --gap: 10px;
+  --tap: 58px;                          /* 버튼 높이. 네/아니요는 64px, 조용한 버튼은 46px */
+  --radius-control: 16px;
+  --radius-panel: 20px;
+}
