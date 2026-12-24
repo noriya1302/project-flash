@@ -1,0 +1,21 @@
+지역,잃어버린 뒤,지금 있을 곳,전화번호,여기에 있는 기간,그다음 가는 곳,출처,메모
+대구,방금 내렸을 때,내린 역,phonebook.csv의 역 번호,찾으러 올 때까지 잠깐,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,같은 날 늦게 알았을 때,1호선 종착역 설화명곡역,053-634-2674,,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,같은 날 늦게 알았을 때,1호선 안심역,053-963-7769,,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,1호선은 하양까지 늘어나서 하양역에도 물어보기
+대구,같은 날 늦게 알았을 때,2호선 종착역 문양역,053-584-6826,,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,같은 날 늦게 알았을 때,2호선 종착역 영남대역,053-801-3785,,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,같은 날 늦게 알았을 때,3호선 고객관제,053-640-7765,,유실물센터,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,하루 이틀 뒤,반월당역 유실물센터,053-640-3333,7일,경찰서,https://www.dtro.or.kr/index.do?menu_id=00000611,
+대구,일주일 뒤,경찰서,182,6개월,국가로 넘어감,https://www.dtro.or.kr/index.do?menu_id=00000611,어느 경찰서에 있는지는 아래 대구 유실물 API에서 확인
+부산,같은 날,주운 역,phonebook.csv의 역 번호,다음 날 오전 10시까지,유실물센터,https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010401,늦게 알았으면 종착역에도 물어보기
+부산,다음 날 오전 10시 뒤,서면역 유실물센터,051-640-7339,주운 날부터 7일,경찰,https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010401,
+부산,일주일 뒤,경찰서,182,,,https://www.humetro.busan.kr/homepage/default/page/subLocation.do?menu_no=1001010401,
+인천,방금 내렸을 때,내린 역,phonebook.csv의 역 번호,,유실물센터,https://www.ictr.or.kr/main/customer/lost.jsp,늦게 알았으면 종착역에도 물어보기
+인천,하루 이틀 뒤,인천시청역 유실물센터,032-451-3650,1주일,경찰,https://www.ictr.or.kr/main/customer/lost.jsp,
+인천,일주일 뒤,경찰서,182,,,https://www.ictr.or.kr/main/customer/lost.jsp,
+광주,같은 날,내린 역,phonebook.csv의 역 번호,,유실물센터,https://www.grtc.co.kr/subway/contents/lostNFoundInfo,
+광주,며칠 뒤,소태역 유실물센터,062-604-8554,7일,경찰서,https://www.grtc.co.kr/subway/contents/lostNFoundInfo,
+광주,일주일 넘게 지났을 때,경찰서,182,6개월,,https://www.grtc.co.kr/subway/contents/lostNFoundInfo,
+대전,방금 내렸을 때,내린 역,phonebook.csv의 역 번호,,유실물센터,https://www.djtc.kr/kor/page.do?menuIdx=311,늦게 알았으면 종착역에도 물어보기
+대전,며칠 뒤,정부청사역 유실물센터,042-539-3939,7일,경찰서,https://www.djtc.kr/kor/page.do?menuIdx=311,
+대전,일주일 넘게 지났을 때,경찰서,182,1년,국가로 넘어감,https://www.djtc.kr/kor/page.do?menuIdx=311,
