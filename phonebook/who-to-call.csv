@@ -7,6 +7,7 @@
 기차,"대합실, 승강장, 역 화장실",그 역,철도고객센터,phonebook.csv 기차역,역을 맡은 곳이 보관함,법,https://www.law.go.kr/LSW/lsInfoP.do?lsId=001261
 시내버스,버스 안,그 번호의 버스 회사,시내버스조합,phonebook.csv 시내버스의 맡는 범위,차고지에 들어와서 발견될 때가 많음,우리 생각,
 시외버스와 고속버스,버스 좌석,표에 적힌 버스 회사,도착한 터미널,표를 보고 묻기(전화번호부에 아직 없음),차 안은 버스 회사가 맡음,법,https://www.law.go.kr/LSW/lsInfoP.do?lsId=001261
+전세버스,"통근버스, 체험학습 버스, 여행 버스","버스를 빌린 곳(학교, 회사, 여행사)",그 버스 회사,phonebook.csv 전세버스,버스를 빌린 곳이 어느 버스였는지 알고 있음,우리 생각,
 터미널,"대합실, 매표소, 화장실",그 터미널,가까운 지구대,phonebook.csv 버스터미널,건물을 맡은 곳이 보관함,법,https://www.law.go.kr/LSW/lsInfoP.do?lsId=001261
 고속도로 휴게소,"식당, 화장실, 주차장",그 방향 휴게소,반대 방향 휴게소,nationwide-places.csv 휴게소,같은 이름이라도 서울 방향과 부산 방향은 번호가 다름,실제 기록,https://www.data.go.kr/data/15025446/standard.do
 택시,차 안,영수증에 적힌 택시 회사,택시를 부른 앱,"phonebook.csv 택시, item-shortcuts.csv",카드로 냈으면 영수증으로 차를 찾을 수 있음,우리 생각,
