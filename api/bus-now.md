@@ -7,7 +7,7 @@
 
 | 주소 | 보내는 것 | 받는 것 |
 |---|---|---|
-| `POST https://amatda-think.noriya1302.workers.dev/road` | `{"city":"대구","no":"급행1"}` | `names` 정류장 이름들, `at` 정류장의 자리, `routes` 노선. 한 줄은 `[도시, 번호, [정류장 차례], 노선 아이디, [앞 정류장에서 걸리는 시간], 돌아서는 차례, 갈래]` |
+| `POST https://amatda-think.noriya1302.workers.dev/road` | `{"city":"대구","no":"급행1"}` | `say` 보여줄 정류장 이름들, `names` 자료에 적힌 이름 그대로, `at` 정류장의 자리, `routes` 노선. 한 줄은 `[도시, 번호, [정류장 차례], 노선 아이디, [앞 정류장에서 걸리는 시간], 돌아서는 차례, 갈래]` |
 | `POST https://amatda-think.noriya1302.workers.dev/bus` | `{"city":"대구","no":"급행1","to":"강창역","at":1000,"day":0}` | `cars` 그때 그 정류장을 지난 차. 한 줄은 `{no 차량번호, stop 지금 정류장, way 어느 쪽, off 어긋난 분, back 다시 오는 때}` |
 
 - `at`은 그날 0시부터 지난 분이다. 오후 4시 40분은 1000이다.
